@@ -1,0 +1,14 @@
+C:\Users\wqeasdx\Desktop\Calendar\bin\Debug\net9.0\Calendar.exe
+C:\Users\wqeasdx\Desktop\Calendar\bin\Debug\net9.0\Calendar.deps.json
+C:\Users\wqeasdx\Desktop\Calendar\bin\Debug\net9.0\Calendar.runtimeconfig.json
+C:\Users\wqeasdx\Desktop\Calendar\bin\Debug\net9.0\Calendar.dll
+C:\Users\wqeasdx\Desktop\Calendar\bin\Debug\net9.0\Calendar.pdb
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.AssemblyInfoInputs.cache
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.AssemblyInfo.cs
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.csproj.CoreCompileInputs.cache
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.dll
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\refint\Calendar.dll
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.pdb
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\Calendar.genruntimeconfig.cache
+C:\Users\wqeasdx\Desktop\Calendar\obj\Debug\net9.0\ref\Calendar.dll
